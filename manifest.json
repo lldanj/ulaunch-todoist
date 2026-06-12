@@ -1,0 +1,23 @@
+{
+  "required_api_version": "^2.0.0",
+  "name": "Todoist Quick Add",
+  "description": "Add a task to your Todoist Inbox",
+  "developer_name": "lldanj",
+  "icon": "images/icon.png",
+  "preferences": [
+    {
+      "id": "tt_kw",
+      "type": "keyword",
+      "name": "Add Todoist task",
+      "description": "Type this followed by a task description",
+      "default_value": "tt"
+    },
+    {
+      "id": "api_token",
+      "type": "input",
+      "name": "Todoist API Token",
+      "description": "From Todoist Settings > Integrations > Developer. Stored locally only.",
+      "default_value": ""
+    }
+  ]
+}
